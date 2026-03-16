@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Enhanced Keyboard Diagnostic Tool</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin: 40px;
+    }
+    #log {
+      width: 90%;
+      height: 250px;
+      margin-top: 20px;
+      font-family: monospace;
+      white-space: pre;
+    }
+    button {
+      margin: 10px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    #status {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Enhanced Keyboard Diagnostic Tool</h2>
+
+  <button onclick="startRecording()">Start Recording</button>
+  <button onclick="stopRecording()">Stop Recording</button>
+  <button onclick="clearLog()">Clear Log</button>
+  <button onclick="downloadLog()">Download Log</button>
+
+  <div id="status">Status: Not Recording</div>
+
+  <textarea id="log" readonly placeholder="Key log will appear here..."></textarea>
+
+  <script>
+    let recording = false;
+    let logData = [];
+
+    function startRecording() {
+      recording = true;
+      document.getElementById("status").innerText = "Status: Recording...";
+    }
+
+    function stopRecording() {
+      recording = false;
+      document.getElementById("status").innerText = "Status: Stopped";
+    }
+
+    function clearLog() {
+      logData = [];
+      document.getElementById("log").value = "";
+    }
+
+    function getTimestamp() {
+      const now = new Date();
+      return now.toLocaleTimeString() + "." + now.getMilliseconds().toString().padStart(3, "0");
+    }
+
+    function formatModifiers(event) {
+      const mods = [];
+      if (event.ctrlKey) mods.push("Ctrl");
+      if (event.altKey) mods.push("Alt");
+      if (event.shiftKey) mods.push("Shift");
+      if (event.metaKey) mods.push("Meta");
+      return mods.length ? mods.join("+") + "+" : "";
+    }
+
+    function recordEvent(type, event) {
+      if (!recording) return;
+      event.preventDefault(); // prevent scrolling/other browser actions
+
+      const timestamp = getTimestamp();
+      const modifiers = formatModifiers(event);
+      const entry = `${timestamp} | ${type} | ${modifiers}${event.key} | Code: ${event.code}`;
+
+      logData.push(entry);
+      document.getElementById("log").value = logData.join("\n");
+    }
+
+    document.addEventListener("keydown", (event) => recordEvent("DOWN", event));
+    document.addEventListener("keyup", (event) => recordEvent("UP", event));
+
+    function downloadLog() {
+      const blob = new Blob([logData.join("\n")], { type: "text/plain" });
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = "keyboard-diagnostic-log.txt";
+      link.click();
+    }
+  </script>
+
+</body>
+</html>

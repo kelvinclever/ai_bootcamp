@@ -1,0 +1,514 @@
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 12:35:24
+User       : kelvin
+Input      : [SYSTEM: User onboarded]
+Intent     : onboarding
+Tool Used  : none
+Response   : User 'kelvin' registered as 'student'.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 12:35:34
+User       : kelvin
+Input      : hi
+Intent     : general_chat
+Tool Used  : none
+Response   : Hello, kelvin! 👋 Welcome to the Campus Assistant. As a Student, I can help you with:
+  • University policies and regulations
+  • Course timetables and schedules
+  • Room bookings
+  • Submitting complaints
+What would you like help with today?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 12:36:16
+User       : kelvin
+Input      : Have not attended class today,how can i speak to the lecturer
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I'm not sure I understand, kelvin. I can help with:
+  • University policies
+  • Course timetables
+  • Room bookings
+  • Complaints
+Could you rephrase your question or choose one of the above?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 12:36:50
+User       : kelvin
+Input      : show me the timetable
+Intent     : timetable_query
+Tool Used  : check_timetable
+Response   : Sure, kelvin! Which course would you like the timetable for? Please provide the course code (e.g., CS101, MATH201).
+Available courses: CS101, MATH201, ENG301, PHY101, BUS401
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 12:37:05
+User       : kelvin
+Input      : cs101
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I'm not sure I understand, kelvin. I can help with:
+  • University policies
+  • Course timetables
+  • Room bookings
+  • Complaints
+Could you rephrase your question or choose one of the above?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 12:37:42
+User       : kelvin
+Input      : who are you?
+Intent     : general_chat
+Tool Used  : none
+Response   : I'm the Intelligent Campus Assistant 🎓. I can help you with:
+  1. 📜 University policies (attendance, exams, fees, etc.)
+  2. 📅 Course timetables
+  3. 🏫 Room bookings
+  4. 📋 Complaint submissions
+Just tell me what you need!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 12:43:26
+User       : kelvin
+Input      : I need to book a room please help
+Intent     : room_booking_request
+Tool Used  : check_room_availability / make_booking
+Response   : I'd be happy to help you book a room, kelvin! Which room would you like to book?
+Available rooms: A101, A102, B201, C310, D201, Lab1, ConferenceRoom
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 12:43:45
+User       : kelvin
+Input      : room A101
+Intent     : room_booking_request
+Tool Used  : check_room_availability / make_booking
+Response   : Great choice — A101! What date would you like to book it for? (Format: YYYY-MM-DD)
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 12:44:27
+User       : kelvin
+Input      : Date 2026-01-01
+Intent     : room_booking_request
+Tool Used  : check_room_availability / make_booking
+Response   : And what time would you like to book A101 on 2026-01-01? (Format: HH:MM, e.g., 10:00)
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 12:45:19
+User       : kelvin
+Input      : Time 09:00
+Intent     : room_booking_request
+Tool Used  : check_room_availability / make_booking
+Response   : ✅ Your room booking is confirmed!
+  🏫 Room: A101
+  📅 Date: 2026-01-01
+  🕐 Time: 09:00
+Please remember to bring your student/staff ID. Enjoy your booking, kelvin!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 12:55:29
+User       : kelvin
+Input      : ji
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I'm not sure I understand, kelvin. I can help with:
+  • University policies
+  • Course timetables
+  • Room bookings
+  • Complaints
+Could you rephrase your question or choose one of the above?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:23:01
+User       : kelvin
+Input      : [SYSTEM: User onboarded]
+Intent     : onboarding
+Tool Used  : none
+Response   : User 'kelvin' registered as 'student'.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:23:29
+User       : kelvin
+Input      : I missed class today help me talk to the lecturer
+Intent     : general_chat
+Tool Used  : none
+Response   : I can assist you with contacting your lecturer. If you need their contact details or if there's a specific course you missed and require information about, I can help with that. Please provide the course code or any additional information you have about the class you missed.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:23:54
+User       : kelvin
+Input      : software engineering
+Intent     : unknown_intent
+Tool Used  : none
+Response   : It seems like we need more specific information to proceed. If "Software Engineering" corresponds to a specific course code that you are enrolled in, or if you have any particular questions or actions you'd like to take concerning the missed class, please let me know.
+
+If it's part of a course like CS101 or similar, confirming the course code would be helpful. Do you have any specific requests, such as accessing today's class materials or contacting the lecturer directly?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:24:44
+User       : kelvin
+Input      : yes i need to access todays lessons
+Intent     : unknown_intent
+Tool Used  : none
+Response   : Could you please provide me with the specific course code for the Software Engineering class so I can check the timetable and help you accordingly?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:25:10
+User       : kelvin
+Input      : which course code are available
+Intent     : general_chat
+Tool Used  : none
+Response   : The available course codes are:
+
+- CS101
+- MATH201
+- ENG301
+- PHY101
+- BUS401
+
+Please let me know which one corresponds to your Software Engineering class, or if it's another course not listed here.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:25:31
+User       : kelvin
+Input      : my course is math201
+Intent     : unknown_intent
+Tool Used  : check_timetable
+Response   : Today's MATH201 class was scheduled from 08:00 to 10:00 in Room A105, taught by Prof. Johnson. 
+
+If you need to contact Prof. Johnson for the lesson materials or any other inquiries, you might want to check your student portal for contact details or email directly if you have their address. If there's anything else you'd like me to assist with, please let me know!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:26:13
+User       : kelvin
+Input      : can you also help me learn the missed classes
+Intent     : general_chat
+Tool Used  : none
+Response   : Unfortunately, I don't have direct access to class materials or recordings. However, I recommend checking your online student portal or learning management system where professors often upload lecture notes and other materials. You might also consider reaching out to classmates to share notes or form a study group.
+
+If you need more assistance or resources, I suggest contacting Prof. Johnson directly through email or visiting during office hours. They will be the best resource for providing you with the content covered in the class you missed.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:26:36
+User       : kelvin
+Input      : kwenda
+Intent     : unknown_intent
+Tool Used  : none
+Response   : It seems like you're frustrated. If there's anything specific you'd like help with or if there's another way I can assist you, please let me know. I'm here to help!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:27:07
+User       : kelvin
+Input      : whtas my namme
+Intent     : unknown_intent
+Tool Used  : none
+Response   : Your name is Kelvin. How can I assist you further today, Kelvin?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:29:06
+User       : kelvin
+Input      : great
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I'm glad to hear that! If there's anything else you need, feel free to ask. Have a wonderful day, Kelvin!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:29:15
+User       : kelvin
+Input      : I am hungry
+Intent     : unknown_intent
+Tool Used  : none
+Response   : It sounds like it's time for a meal! While I can't provide food, visiting a campus cafeteria or grabbing a bite from a nearby spot might be a good idea.
+
+If you need recommendations for places to eat on or near campus, let me know!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:30:33
+User       : kelvin
+Input      : recomend places near kirinyaga university
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I currently don't have access to specific information about dining options near Kirinyaga University. You might want to check local maps or ask colleagues and students on campus for their recommendations.
+
+If there's anything else I can assist you with, feel free to let me know!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:32:19
+User       : kelvin
+Input      : Which university can you access?
+Intent     : general_chat
+Tool Used  : none
+Response   : I can assist with general university-related queries and functionalities as outlined in the tools available for the current context, but I don't have access to information about any specific real-world universities or their locations.
+
+If you need information related to the fictional university setup here, I'm happy to help with that! If your query concerns a specific real-world university, I'd recommend contacting the university directly or checking their official website.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:33:41
+User       : kelvin
+Input      : remind me the exam rules
+Intent     : policy_question
+Tool Used  : search_policy
+Response   : Here are the exam rules:
+
+- **Arrival**: Students must arrive 15 minutes before the exam starts.
+- **Electronic Devices**: Not allowed unless explicitly permitted.
+- **Late Arrivals**: If you arrive more than 30 minutes late, you may be denied entry.
+
+Make sure to prepare accordingly, and if you have any further questions, feel free to ask!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:54:45
+User       : fredrick mutui
+Input      : [SYSTEM: User onboarded]
+Intent     : onboarding
+Tool Used  : none
+Response   : User 'fredrick mutui' registered as 'lecturer'.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:55:07
+User       : fredrick mutui
+Input      : what are the available units for teaching currently
+Intent     : general_chat
+Tool Used  : none
+Response   : The available courses for teaching currently are:
+
+- CS101
+- MATH201
+- ENG301
+- PHY101
+- BUS401
+
+If you need more details about the timetable for any specific course, feel free to ask!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:56:50
+User       : KK
+Input      : [SYSTEM: User onboarded]
+Intent     : onboarding
+Tool Used  : none
+Response   : User 'KK' registered as 'administrator'.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:57:11
+User       : KK
+Input      : HI
+Intent     : general_chat
+Tool Used  : none
+Response   : Could not reach the OpenAI API. Please check your internet connection and try again.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 13:57:45
+User       : KK
+Input      : where am i?
+Intent     : unknown_intent
+Tool Used  : none
+Response   : Could not reach the OpenAI API. Please check your internet connection and try again.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:48:09
+User       : KK
+Input      : hi
+Intent     : general_chat
+Tool Used  : none
+Response   : Hello KK! You're at the university's administration portal, and I'm here to assist you with any questions you may have regarding university policies, course timetables, room bookings, complaints, and more. How can I help you today?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:48:43
+User       : KK
+Input      : tell me all the services that you can assist with
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I can assist with the following services:
+
+1. **University Policies:** I can provide information on rules, regulations, attendance, exams, fees, library hours, plagiarism, wifi, grading, or course registration.
+
+2. **Course Timetables:** I can retrieve the class schedule for specific courses.
+
+3. **Room Bookings:** I can check the availability of rooms and assist with booking them if they're available.
+
+4. **Complaints:** I can help you submit formal complaints in categories like Facilities, IT Support, Academic Issue, and Administration.
+
+If you need help with anything else specific or have any questions, feel free to ask!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:48:56
+User       : KK
+Input      : ok
+Intent     : unknown_intent
+Tool Used  : none
+Response   : Great! If there's anything specific you'd like assistance with, just let me know. I'm here to help!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:49:10
+User       : KK
+Input      : do you know techsavvana
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I'm not familiar with Techsavvana. If it's related to the university or something you need assistance with, could you please provide more details? Otherwise, my abilities are focused on university-related services, and I may not have information on external entities.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:49:38
+User       : KK
+Input      : can you learn from then
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I'm here to assist with university-related questions and tasks and cannot directly learn or integrate information from external sources like Techsavanna. If there's anything specific within the university's domain that you need assistance with, please let me know!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:49:49
+User       : KK
+Input      : quit
+Intent     : general_chat
+Tool Used  : none
+Response   : Session ended by user.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:50:16
+User       : kev
+Input      : [SYSTEM: User onboarded]
+Intent     : onboarding
+Tool Used  : none
+Response   : User 'kev' registered as 'lecturer'.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:50:36
+User       : kev
+Input      : hi, How are you today?
+Intent     : general_chat
+Tool Used  : none
+Response   : Hello Kev! I'm doing well, thank you. How can I assist you today with your university-related tasks?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:51:05
+User       : kev
+Input      : are you afraid of me?
+Intent     : unknown_intent
+Tool Used  : none
+Response   : Not at all, Kev! I'm here to help and support you with any questions or tasks related to the university. How can I assist you today?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:51:25
+User       : kev
+Input      : ok do you know me
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I know you as Kev, a lecturer at the university. How can I assist you with your academic or administrative needs today?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:51:56
+User       : kev
+Input      : what else do you know aboout me?
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I only know that you are a lecturer named Kev. I'm here to assist with university-related inquiries and tasks. If you need help with anything specific, feel free to let me know!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:52:14
+User       : kev
+Input      : great
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I'm glad to hear that! How can I assist you today, Kev? If there's anything you need help with, just let me know.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:52:28
+User       : kev
+Input      : help me teach mathematics
+Intent     : general_chat
+Tool Used  : none
+Response   : I can help you with some specific tasks related to teaching mathematics, such as providing course timetables, checking room availability for your classes, or retrieving policy-related information. How would you like me to assist you with teaching mathematics today, Kev?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:52:59
+User       : kev
+Input      : schedule classesfor me
+Intent     : timetable_query
+Tool Used  : none
+Response   : To help schedule classes, I'll need to check the timetable for the mathematics course you are teaching. Could you please provide me with the course code?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:53:40
+User       : kev
+Input      : i know just math as a course what do you mean by code
+Intent     : unknown_intent
+Tool Used  : none
+Response   : The course code is a unique identifier for each course, like "MATH201" for a mathematics course. Do you know the specific course code for the mathematics class you're teaching, or should I look it up for you if it's one of the available ones?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:55:27
+User       : kev
+Input      : math201
+Intent     : unknown_intent
+Tool Used  : check_timetable
+Response   : Here's the current timetable for MATH201:
+
+- **Tuesday:** 08:00-10:00, Room A105
+- **Thursday:** 08:00-10:00, Room A105
+
+The course is taught by Prof. Johnson and offers 4 credits.
+
+If there's anything else you need to arrange or if there are specific changes you'd like to make, please let me know!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:55:28
+User       : kev
+Input      : teok
+Intent     : unknown_intent
+Tool Used  : none
+Response   : If there's anything else you need or any other questions you might have, feel free to ask, Kev. I'm here to help!
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 14:55:36
+User       : kev
+Input      : quit
+Intent     : general_chat
+Tool Used  : none
+Response   : Session ended by user.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 16:18:50
+User       : kevin
+Input      : [SYSTEM: User onboarded]
+Intent     : onboarding
+Tool Used  : none
+Response   : User 'kevin' registered as 'administrator'.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 16:18:55
+User       : kevin
+Input      : hi
+Intent     : general_chat
+Tool Used  : none
+Response   : Hello Kevin! How can I assist you today?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 16:19:12
+User       : kevin
+Input      : do you know me
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I'm here to assist you with university-related inquiries, but I don't have personal information about you aside from your role as an administrator. How may I help you today, Kevin?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 16:19:27
+User       : kevin
+Input      : kwnda
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I’m here to help with university-related questions. Could you please clarify or let me know what assistance you might need?
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 16:19:38
+User       : kevin
+Input      : kubafu weww
+Intent     : unknown_intent
+Tool Used  : none
+Response   : I'm here to help! If you have any questions about university policies, course timetables, room bookings, or if you need to submit a complaint, feel free to let me know.
+
+----------------------------------------------------------------------
+Timestamp  : 2026-03-10 16:19:50
+User       : kevin
+Input      : gasia hii
+Intent     : general_chat
+Tool Used  : none
+Response   : If you have any concerns or complaints you'd like to address, please feel free to provide me with more details, and I can help you submit a formal complaint. Let me know how you’d like to proceed!
